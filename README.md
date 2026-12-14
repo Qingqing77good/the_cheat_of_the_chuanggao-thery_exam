@@ -1,0 +1,2 @@
+# the_cheat_of_the_chuanggao-thery_exam
+分享一些关于在做创高理论考试时的一些小技巧
